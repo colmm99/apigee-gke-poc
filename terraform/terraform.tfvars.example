@@ -1,0 +1,6 @@
+project_id       = "gke-clusters-337413"
+region           = "europe-west1"
+network_name     = "apigee-gke-network"
+cluster_name     = "apigee-gke-cluster"
+environment_name = "dev"
+apigee_hostname  = "api.example.com"  # Change this to your domain
